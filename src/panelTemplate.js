@@ -9,8 +9,8 @@ window.ADVANCED_SEARCH_PANEL_HTML = `
       top: 16px;
       right: 16px;
       z-index: 2147483647;
-      width: min(560px, 86vw);
-      padding: 14px 12px 12px;
+      width: min(414px, 86vw);
+      padding: 6px 12px;
       border-radius: 12px;
       background: #333131;
       box-shadow: 0 12px 30px rgba(0, 0, 0, 0.18);
